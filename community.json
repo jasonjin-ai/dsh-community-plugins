@@ -1162,7 +1162,7 @@
     "descriptionEn": "Find ideas in chat and try games, 3D scenes and interactive charts in the sidebar. On supported projects, draft a remix prompt with the creator’s name and original link, then edit it before sending. Browsing and previews require a network connection.",
     "repo": "https://github.com/beacon-ai-labs/dsh-explore",
     "npm": "@beacon-ai-labs/dsh-explore",
-    "version": "0.6.17",
+    "version": "0.6.21",
     "category": "ui",
     "subcategory": "panel"
   },
