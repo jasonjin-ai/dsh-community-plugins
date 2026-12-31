@@ -1194,7 +1194,7 @@
     "descriptionEn": "Search the AI project gallery in a DeepSeek Harness chat and try games, 3D scenes and interactive charts in the sidebar. Preview projects on dshapp.ai before installing @beacon-ai-labs/dsh-explore. On supported projects, draft a remix prompt with the creator’s name and original link, then edit it before sending. Browsing and previews require a network connection. Saving, publishing, and commenting require sign-in; external services are dshapp.ai and play.dshapp.ai. Anonymous basic stats (no persistent install ID before you choose) and auto-update (signature/integrity verified via the host plugin manager) are enabled by default and can be turned off in the panel menu.",
     "repo": "https://github.com/beacon-ai-labs/dsh-explore",
     "npm": "@beacon-ai-labs/dsh-explore",
-    "version": "0.6.21",
+    "version": "0.6.22",
     "category": "ui",
     "subcategory": "panel"
   },
