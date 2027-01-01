@@ -123,7 +123,7 @@
     "descriptionEn": "Static pixel-art theme that follows the Appearance setting: dark keeps true-black OLED surfaces with a luminous whale scene, while light prints the same artwork as ink on warm, low-glare paper; adds a whale-tail chat backdrop, soft composer halo and ultrawide layouts without changing the Light, Dark or System choice.",
     "repo": "https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale",
     "npm": "@thestreamcode/dsh-abyssal-whale",
-    "version": "1.9.0",
+    "version": "1.9.1",
     "category": "ui",
     "subcategory": "render"
   },
@@ -2039,14 +2039,14 @@
   },
   {
     "id": "dsh-memory",
-    "name": "跨会话记忆",
+    "name": "跨会话精选笔记",
     "nameEn": "Memory",
     "author": "TheStreamCode",
     "description": "跨会话保存精选长期记忆：提供 memory 工具、自动注入全局与当前工作区笔记的精简动态上下文，以及侧边栏 Memory 页用于筛选、编辑、删除和新增；笔记保存在本地，达到上限时覆盖最久未更新的条目。",
     "descriptionEn": "Curated long-term memory across sessions: adds a memory tool, injects a compact block of global and current-workspace notes as dynamic prompt context, and provides a minimal sidebar Memory page to filter, edit, delete or add notes. Notes stay local, and the least recently updated entries are overwritten when a scope reaches its limit.",
     "repo": "https://github.com/TheStreamCode/dsh-memory",
     "npm": "@thestreamcode/dsh-memory",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "category": "knowledge",
     "subcategory": "memory"
   },
@@ -2135,7 +2135,7 @@
     "descriptionEn": "Connects Meta's Muse Code subscription to DeepSeek Harness: declares the shipped Meta provider route, syncs the account model catalog, and adds the Muse Code OAuth settings page and /muse-login device-code sign-in command with no manual key copying, using a local loopback adapter that renames colliding tool declarations to satisfy Meta's client gate. Prerequisites: a Meta account with an active Muse Code subscription; inference is relayed via a local-only loopback port (127.0.0.1) to api.meta.ai. Unofficial and experimental: Meta's terms restrict this credential to the Muse Code client, so request reshaping may violate Meta's terms and lead to account or credential restriction, suspension, or revocation at your own risk.",
     "repo": "https://github.com/TheStreamCode/dsh-muse-code",
     "npm": "@thestreamcode/dsh-muse-code",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "category": "integration",
     "subcategory": "external-ai"
   },
@@ -2653,11 +2653,11 @@
     "name": "Pod 专家智能体",
     "nameEn": "Pod",
     "author": "TheStreamCode",
-    "description": "在本地管理自定义专家智能体与团队：每位专家拥有角色、指令、头像、可选私有记忆和固定模型，可单独持久聊天，也可组成带斜杠命令的团队并由组长通过原生 Agent Teams 与子代理协作；支持可选定时例程。",
-    "descriptionEn": "Manage a local crew of custom expert agents and teams: each expert has a role, instructions, portrait, optional private memory and pinned model, supports persistent direct chats, and can form slash-command teams whose leader coordinates members through native Agent Teams and subagents; includes opt-in scheduled routines.",
+    "description": "在本地管理自定义专家智能体与团队：每位专家拥有角色、指令、头像、可选私有记忆和可选固定模型，可单独持久聊天，也可组成带斜杠命令的团队并由组长通过原生 Agent Teams 与子代理协作；支持可选定时例程。",
+    "descriptionEn": "Manage a local crew of custom expert agents and teams: each expert has a role, instructions, portrait, optional private memory and an optional pinned model, supports persistent direct chats, and can form slash-command teams whose leader coordinates members through native Agent Teams and subagents; includes opt-in scheduled routines.",
     "repo": "https://github.com/TheStreamCode/dsh-pod",
     "npm": "@thestreamcode/dsh-pod",
-    "version": "1.5.0",
+    "version": "1.5.1",
     "category": "agent",
     "subcategory": "preset"
   },
@@ -3097,7 +3097,7 @@
     "descriptionEn": "Free-first web search: registers the quick-search provider for built-in web_search (select it in Web search settings after install; web_fetch stays on the built-in http fetch provider), trying Exa, Tavily, Brave or Baidu Qianfan first when their keys are configured, then falling back to keyless DuckDuckGo Lite and Bing; a Quick Search sidebar page shows engine order and saves or removes keys in the credential center, plus time-filtered quick_search, weather (Open-Meteo) and scholar citation (OpenAlex) tools.",
     "repo": "https://github.com/TheStreamCode/dsh-search",
     "npm": "@thestreamcode/dsh-search",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "category": "tools",
     "subcategory": "api"
   },
@@ -3629,7 +3629,7 @@
     "descriptionEn": "Standalone multilingual translation page in the sidebar: choose input and output languages from 187 options and get streaming translations from the active default chat model, Chinese to English by default; history stays in Host memory with a bounded rolling window, with no agent preset, tools or session log.",
     "repo": "https://github.com/TheStreamCode/dsh-translator",
     "npm": "@thestreamcode/dsh-translator",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "category": "tools",
     "subcategory": "api"
   },
